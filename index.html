@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <title>Tlly Alignment Fix</title>
+  
+
+
+</head>
+<body>
+  <div class="card">
+    <!-- Header -->
+    <div class="header">
+      <span>All pages</span>
+      <input type="checkbox" id="all-pages">
+    </div>
+
+    <!-- Separator -->
+    <hr />
+
+    <!-- List -->
+    <div class="list-frame">
+      <div class="checkbox-item">
+        <span>Page 1</span>
+        <input type="checkbox" id="page1">
+      </div>
+      <div class="checkbox-item">
+        <span>Page 2</span>
+        <input type="checkbox" id="page2">
+      </div>
+      <div class="checkbox-item">
+        <span>Page 3</span>
+        <input type="checkbox" id="page3">
+      </div>
+      <div class="checkbox-item">
+        <span>Page 4</span>
+        <input type="checkbox" id="page4">
+      </div>
+    </div>
+
+    <!-- Separator -->
+    <hr />
+
+    <!-- Footer -->
+    <div class="footer">
+      <button class="done-btn">Done</button>
+    </div>
+  </div>
+  <script>
+
+    document.getElementById("all-pages").addEventListener("change", function() {
+
+    const checkboxes = document.querySelectorAll('.list-frame input[type="checkbox"]');
+    
+
+    checkboxes.forEach(cb => cb.checked = this.checked);
+  });
+</script>
+
+</body>
+</html>
